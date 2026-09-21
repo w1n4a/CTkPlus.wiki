@@ -1,27 +1,26 @@
 # CTkPlus Wiki
 
-Welcome to the official documentation for CTkPlus, an extension library for CustomTkinter that provides additional useful widgets and UI elements.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>English</h3>
+      <p>An extension library for CustomTkinter that provides additional useful widgets and UI elements. The components completely match the native style and integrate perfectly into applications.</p>
+      <br>
+      <a href="Home-EN"><b>📖 Read Documentation in English</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Русский</h3>
+      <p>Библиотека расширений для CustomTkinter, предоставляющая дополнительные полезные виджеты. Компоненты полностью соответствуют нативному стилю интерфейса и легко встраиваются в проекты.</p>
+      <br>
+      <a href="Home-RU"><b>📖 Читать документацию на русском</b></a>
+    </td>
+  </tr>
+</table>
 
-## About the Project
-CTkPlus adds missing user interface components that look native. It completely matches the CustomTkinter style and integrates perfectly into applications.
+<hr>
 
-## Current Widgets List
-* CTkSpinBox - Step-by-step number selector with arrow buttons
-* CTkSelector - Convenient widget for selecting options
-* CTkMultiList - Multi-selection list for complex data handling
-* CTkEntry - Upgraded text input with built-in StringVar commands
-* CTkEntryButton - Combined entry field with an attached action button
+## Quick Installation / Быстрая установка
 
-## Quick Installation
 ```bash
 pip install ctkplus
 ```
-
----
-
-## Documentation Languages / Выберите язык документации
-Select your preferred language below to read the full guide:
-
-* [English Documentation](Home-EN)
-* [Русская документация](Home-RU)
-
